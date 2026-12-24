@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Reflex Arena • Reaction sprint</title>
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<header><div class="logo"><svg viewBox="0 0 60 38" fill="currentColor"><path d="M12 1H57L50 17 34 22 44 37H29L15 17 40 12 41 10H9ZM7 16H16L10 37H0Z"/></svg>REFLEX<span>ARENA</span></div>
+<div class="right"><button id="best"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 3h10v7a5 5 0 01-10 0zM7 5H2q0 7 5 7M17 5h5q0 7-5 7M12 15v5M7 21h10"/></svg><span id="record">Local scores</span></button><button id="full" aria-label="Toggle fullscreen"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" fill="none"><path d="M3 9V3H9M15 3H21V9M3 15V21H9M15 21H21V15"/></svg></button></div></header>
+<main>
+<div id="arena">
+<div class="hud mono"><span><i></i> <span id="status">READY</span></span><span id="clock">20.0 S</span></div>
+<div id="scene">
+<div id="menu">
+<div class="mono kicker">REACTION SPRINT</div>
+<h1>REFLEX <em>ARENA</em></h1>
+<p>Hit solid pads. Let striped traps pass.<br>20 signals. 4 waves. One second per decision.</p>
+<div class="actions"><button class="primary" id="start">Play solo <svg viewBox="0 0 24 24"><path d="M4 12H20M13 5L20 12L13 19" fill="none" stroke="#03111f" stroke-width="3"/></svg></button><button id="duel">2-player duel</button></div>
+</div>
+<div id="live" hidden><div id="round" class="mono"></div><h2 id="cue"></h2><div id="feedback"></div><div id="trail"></div></div>
+<div id="finish" hidden><div id="outcome" class="mono"></div><h2 id="points"></h2><div id="stats"></div><div class="actions"><button class="primary" id="again">Play again</button><button id="review">Breakdown</button><button id="back">Menu</button></div></div>
+</div><div id="track"><div></div></div>
+</div>
+<div class="strip mono"><span id="hint">TAP A PAD OR USE YOUR KEYBOARD</span><button id="help">How to play <b>?</b></button><button id="quit" hidden>End round</button></div>
+<div id="pads"></div>
+<footer class="mono"><button id="card">Circuit 01</button><span id="space">SPACE &nbsp; · &nbsp; START</span></footer>
+</main>
+<dialog id="panel"><button id="close" aria-label="Close">×</button><div id="content"></div></dialog>
+<script src="circuits.js"></script><script src="game.js"></script></body></html>
